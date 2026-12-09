@@ -3,7 +3,7 @@
     <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
       <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#121A24" stroke-width="1"/>
     </pattern>
-    <radialGradient id="glow" cx="0.5" cy="0.55" r="0.55">
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
       <stop offset="0" stop-color="#FF6B35" stop-opacity="0.20"/>
       <stop offset="0.55" stop-color="#FF6B35" stop-opacity="0.05"/>
       <stop offset="1" stop-color="#FF6B35" stop-opacity="0"/>
@@ -14,9 +14,7 @@
   <rect width="512" height="512" rx="96" fill="url(#grid)"/>
   <rect width="512" height="512" rx="96" fill="url(#glow)"/>
 
-  <text x="256" y="330" text-anchor="middle"
-        font-family="'Space Grotesk','Inter',system-ui,-apple-system,'Segoe UI',sans-serif"
-        font-size="300" font-weight="700" fill="#F1F5F9" letter-spacing="-8">R</text>
+  <path fill="#F1F5F9" d="M177.70 343.00V133.00H268.90Q288.70 133.00 303.40 139.90Q318.10 146.80 326.20 159.40Q334.30 172.00 334.30 189.10V192.70Q334.30 211.60 325.30 223.30Q316.30 235.00 303.10 240.40V245.80Q315.10 246.40 321.70 254.05Q328.30 261.70 328.30 274.30V343.00H288.70V280.00Q288.70 272.80 284.95 268.30Q281.20 263.80 272.50 263.80H217.30V343.00ZM217.30 227.80H264.70Q278.80 227.80 286.75 220.15Q294.70 212.50 294.70 199.90V196.90Q294.70 184.30 286.90 176.65Q279.10 169.00 264.70 169.00H217.30Z"/>
 
-  <rect x="176" y="352" width="160" height="16" rx="8" fill="#FF6B35"/>
+  <rect x="177.50" y="363" width="157" height="16" rx="8" fill="#FF6B35"/>
 </svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Rodrigo Aquino — Rust, Python and side projects">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#10161F" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0A0E14" stop-opacity="0"/>
+      <stop offset="0.55" stop-color="#0A0E14" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0A0E14" stop-opacity="1"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#FF6B35" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FF6B35" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="280" fill="#0A0E14"/>
+  <rect width="1200" height="280" fill="url(#grid)"/>
+  <rect width="1200" height="280" fill="url(#fade)"/>
+
+  <circle cx="960" cy="140" r="190" fill="url(#glow)"/>
+
+  <!-- hub -->
+  <g stroke="#233041" stroke-width="1.5">
+    <line x1="960" y1="140" x2="1060" y2="80"/>
+    <line x1="960" y1="140" x2="1060" y2="200"/>
+    <line x1="960" y1="140" x2="860" y2="80"/>
+    <line x1="960" y1="140" x2="860" y2="200"/>
+  </g>
+  <g fill="#4CC9F0">
+    <circle cx="1060" cy="80" r="5"/>
+    <circle cx="1060" cy="200" r="5"/>
+    <circle cx="860" cy="80" r="5"/>
+    <circle cx="860" cy="200" r="5"/>
+  </g>
+  <circle cx="960" cy="140" r="11" fill="#FF6B35"/>
+  <circle cx="960" cy="140" r="20" fill="none" stroke="#FF6B35" stroke-opacity="0.35"/>
+
+  <!-- identity -->
+  <text x="72" y="58" font-family="'Space Grotesk','Inter',system-ui,-apple-system,'Segoe UI',sans-serif" font-size="24" font-weight="700" fill="#F1F5F9">R</text>
+  <rect x="95" y="57" width="15" height="3" fill="#FF6B35"/>
+
+  <text x="72" y="140" font-family="'Space Grotesk','Inter',system-ui,-apple-system,'Segoe UI',sans-serif" font-size="64" font-weight="700" fill="#F1F5F9" letter-spacing="-1">Rodrigo Aquino</text>
+  <rect x="72" y="160" width="64" height="4" rx="2" fill="#FF6B35"/>
+
+  <text x="72" y="205" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="21" fill="#94A3B8">Rust, Python and side projects.</text>
+
+  <text x="72" y="248" font-family="'JetBrains Mono','SFMono-Regular',Consolas,monospace" font-size="15" fill="#64748B">github.com/rodraah</text>
+</svg>

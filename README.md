@@ -15,6 +15,12 @@ know came from side projects — and from the times they broke.
 
 ## Projects
 
+**[revaanp](https://github.com/rodraah/revaanp)** · `Rust` `nih-plug` `egui`
+
+Guitar amp simulator using an ANN-based DSP model. Ships as a standalone app and
+a VST3/CLAP plugin, with a fixed 44.1 kHz engine and resampling at the
+boundaries.
+
 **[linko](https://github.com/rodraah/linko)** · `Rust` `GTK4` `libadwaita`
 
 A tiny Linux utility that opens any URL in the browser you choose, per link.
@@ -40,12 +46,6 @@ notifications.
 Membership, events and scheduling platform with RSVP and a REST API as the
 single source of truth between backend and frontend. Born from a real workflow
 that outgrew spreadsheets.
-
-**revaanp** · `private` · `Rust` `nih-plug` `egui`
-
-Guitar amp simulator using an ANN-based DSP model. Ships as a standalone app and
-a VST3/CLAP plugin, with a fixed 44.1 kHz engine and resampling at the
-boundaries.
 
 ---
 

@@ -21,12 +21,6 @@ Guitar amp simulator using an ANN-based DSP model. Ships as a standalone app and
 a VST3/CLAP plugin, with a fixed 44.1 kHz engine and resampling at the
 boundaries.
 
-**[linko](https://github.com/rodraah/linko)** · `Rust` `GTK4` `libadwaita`
-
-A tiny Linux utility that opens any URL in the browser you choose, per link.
-GTK4 interface, desktop-entry integration, and a release ready to drop in
-`~/.local/bin`.
-
 **[tcc-app](https://github.com/rodraah/tcc-app)** · `Python` `MediaPipe` `edge-tts`
 
 Accessibility app that controls Windows by voice and hand gestures at the same
@@ -38,6 +32,12 @@ commands, a system tray and a first-run setup wizard.
 Distributed air-quality monitor: mobile client, its own API and external data
 providers. City search, AQI and pollutant history, custom alerts and push
 notifications.
+
+**[linko](https://github.com/rodraah/linko)** · `Rust` `GTK4` `libadwaita`
+
+A tiny Linux utility that opens any URL in the browser you choose, per link.
+GTK4 interface, desktop-entry integration, and a release ready to drop in
+`~/.local/bin`.
 
 ## In progress
 

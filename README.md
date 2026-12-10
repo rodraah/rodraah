@@ -11,7 +11,7 @@
 </p>
 
 I'm a Computer Science graduate who likes building small things. Most of what I
-know came from side projects — and from the times they broke.
+know came from side projects (and from the times they broke).
 
 ## Projects
 

@@ -41,7 +41,7 @@ GTK4 interface, desktop-entry integration, and a release ready to drop in
 
 ## In progress
 
-**Planship** · `private` · `Rust` `Axum` `SQLite` `Vue 3`
+**Prelume** · `private` · `Rust` `Axum` `SQLite` `Vue 3`
 
 Membership, events and scheduling platform with RSVP and a REST API as the
 single source of truth between backend and frontend. Born from a real workflow
